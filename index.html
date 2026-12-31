@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samnak Sambodhi 三宝寺 · Buddhist Temple in Kepong</title>
+  <meta name="description" content="Theravāda Buddhist temple (三宝寺) in Taman Desa Jaya, Kepong. Open daily 7 am–7 pm. Everyone is welcome, including first-time visitors." />
+  <link rel="canonical" href="https://samnak-sambodhi.github.io/" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BuddhistTemple","name":"Samnak Sambodhi Buddhist Temple","alternateName":"三宝寺","url":"https://samnak-sambodhi.github.io/","image":"https://samnak-sambodhi.github.io/assets/images/temple-exterior.jpg",
+   "address":{"@type":"PostalAddress","streetAddress":"19, Jalan 38, Taman Desa Jaya, Kepong","postalCode":"52100","addressRegion":"Selangor","addressCountry":"MY"},
+   "openingHours":"Mo-Su 07:00-19:00","email":"samnaksambodhidesajaya@gmail.com","sameAs":["https://www.facebook.com/SamnakSambodhiDesaJaya/"]}
+  </script>
+  <meta property="og:title" content="Samnak Sambodhi Buddhist Temple · 三宝寺" />
+  <meta property="og:url" content="https://samnak-sambodhi.github.io/" />
+  <meta property="og:image" content="https://samnak-sambodhi.github.io/assets/images/temple-exterior.jpg" />
+  <link rel="icon" href="./assets/images/temple-emblem.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&family=Noto+Sans+Myanmar:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-view" data-i18n="skip">Skip to content</a>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brand-home-link">
+        <span class="brand-mark" aria-hidden="true">☸</span>
+        <span class="brand-text">
+          <strong>Samnak Sambodhi</strong>
+          <small>Buddhist Temple · 三宝寺</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home" data-page-link="home" data-i18n="nav_home">Home</a>
+        <a href="#about" data-page-link="about" data-i18n="nav_about">About</a>
+        <a href="#gallery" data-page-link="gallery" data-i18n="nav_gallery">Gallery</a>
+        <a href="#notices" data-page-link="notices" data-i18n="nav_notices">Notices &amp; Archive</a>
+        <a href="#visit" data-page-link="visit" data-i18n="nav_visit">Visit &amp; Etiquette</a>
+        <a href="#guide" data-page-link="guide" data-i18n="nav_guide">Incense Guide</a>
+        <a href="#donate" data-page-link="donate" data-i18n="nav_donate">Donate</a>
+      </nav>
+
+      <button type="button" id="size-btn" class="size-btn" aria-pressed="false" data-i18n-label="text_size" aria-label="Larger text">A+</button>
+
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        <button type="button" class="lang-btn" data-lang="ms">BM</button>
+        <button type="button" class="lang-btn" data-lang="my">မြန်မာ</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WEBSITE VIEW -->
+  <main id="main-view" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="home" class="hero page-section" data-page="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero_eyebrow">Theravāda Buddhist Sanctuary · Est. 1989</p>
+          <h1 data-i18n="hero_title">Samnak Sambodhi Buddhist Temple</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Whether you are familiar with Buddhism or visiting for the first time, Samnak Sambodhi Buddhist Temple welcomes you with respect and kindness.
+          </p>
+          <div class="hero-meta">
+            <div class="meta-pill">
+              <span class="meta-label" data-i18n="hours_label">Hours</span>
+              <span data-i18n="hours_value">Open daily, 7:00 am – 7:00 pm</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-label" data-i18n="address_label">Location</span>
+              <span>19, Jalan 38, Taman Desa Jaya, Kepong, 52100 Selangor</span>
+            </div>
+          </div>
+          <p class="upcoming-line" data-upcoming hidden><a href="#notices"><strong data-i18n="upcoming_badge">Upcoming</strong> <span data-i18n="upcoming_title"></span></a></p>
+          <p class="open-line"><span id="open-status"></span></p>
+          <div class="hero-actions">
+            <a href="#notices" class="btn btn-primary" data-i18n="cta_notices">Past Notices &amp; Events</a>
+            <a href="#guide" class="btn btn-secondary" data-i18n="cta_guide">13-Incense Offering Guide</a>
+            <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Samnak+Sambodhi%2C+19+Jalan+38%2C+Taman+Desa+Jaya%2C+Kepong%2C+52100">📍 Google Maps</a>
+            <a href="#donate" class="btn btn-secondary" data-i18n="nav_donate">Donate</a>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <img
+            src="./assets/images/temple-exterior.jpg"
+            alt="Samnak Sambodhi Buddhist Temple exterior gate and yellow facade"
+            loading="eager"
+          />
+          <figcaption data-i18n="hero_caption">Samnak Sambodhi Buddhist Temple, Taman Desa Jaya, Kepong</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section page-section" data-page="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="about_eyebrow">ABOUT US · 關於我們</p>
+          <h2 data-i18n="about_title">A Peaceful Refuge Since 1989</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="about_p1">
+              Samnak Sambodhi Buddhist Temple is a Theravāda Buddhist sanctuary established in 1989 in Taman Desa Jaya, Kepong, Selangor. Since its founding, the temple has served as a peaceful refuge for individuals and families seeking spiritual guidance, community connection, and the timeless teachings of the Buddha.
+            </p>
+            <p data-i18n="about_p2">
+              Under the guidance of Dr. Ashin Khemacara, the temple continues to uphold the Dhamma through traditional practices, compassionate service, and a welcoming environment for devotees of all backgrounds — including local Malaysians, Chinese, Burmese, and practitioners of all ages.
+            </p>
+            <p data-i18n="about_p3">
+              The temple grounds house several revered features, including large Buddha statues, a compassionate Guanyin statue, a spiritually significant Four-Faced Buddha statue, and the cherished wish-granting rock.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <article class="highlight-card">
+              <h3 data-i18n="hl_1_title">Regular Practices</h3>
+              <p data-i18n="hl_1_desc">Chanting sessions, guided meditation, Uposatha Days, and Vesak &amp; Kathina observances.</p>
+            </article>
+            <article class="highlight-card">
+              <h3 data-i18n="hl_2_title">Open to Everyone</h3>
+              <p data-i18n="hl_2_desc">No prior Buddhist knowledge is required. Our community is happy to guide you on chanting, meditation, and etiquette.</p>
+            </article>
+            <article class="highlight-card">
+              <h3 data-i18n="hl_3_title">Sacred Landmarks</h3>
+              <p data-i18n="hl_3_desc">Main Buddha Hall, Guanyin Statue, Four-Faced Buddha Statue, and the Wish-Granting Rock.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="card buddhism-intro">
+          <h3 data-i18n="intro_title">Introduction to Buddhism</h3>
+          <p data-i18n="intro_p1">Curious about Buddhism, visiting a temple for the first time, or looking for a quiet place to reflect? You are welcome here. You do not need to be a Buddhist or know anything beforehand. Come as you are, with a sincere heart.</p>
+          <p data-i18n="intro_p2">Buddhism is a path of understanding, mindfulness and compassion, taught by the Buddha more than 2,500 years ago. It helps us grow in wisdom, kindness and inner peace in daily life.</p>
+          <p data-i18n="intro_p3">There are no requirements, no forced beliefs and no obligations. Explore at your own pace.</p>
+          <h4 data-i18n="intro_explore">Things you can explore</h4>
+          <ul>
+            <li data-i18n="intro_t1">Basic Dhamma, the Buddha’s teachings</li>
+            <li data-i18n="intro_t2">Ways to meditate</li>
+            <li data-i18n="intro_t3">What the chants mean</li>
+            <li data-i18n="intro_t4">Everyday lessons in kindness, patience and mindfulness</li>
+          </ul>
+          <p><a href="#visit" data-i18n="intro_visit">How to show respect when you visit →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Temple Gallery Section -->
+    <section id="gallery" class="section page-section" data-page="gallery">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="gallery_eyebrow">TEMPLE GALLERY · 寺院風貌</p>
+          <h2 data-i18n="gallery_title">Life &amp; Grounds at Samnak Sambodhi</h2>
+          <p class="section-desc" data-i18n="gallery_desc">Click any photograph to view it in full size.</p>
+        </div>
+
+        <div id="gallery-filters" class="gallery-filters" role="group" aria-label="Photo albums"></div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Announcements & Past Notices / Event Archive -->
+    <section id="notices" class="section page-section" data-page="notices">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="notices_eyebrow">TEMPLE NEWS · 寺務公告與活動回顧</p>
+          <h2 data-i18n="notices_title">Announcements &amp; Event Archive</h2>
+        </div>
+
+        <div class="current-notice-card" data-upcoming hidden>
+          <div>
+            <span class="badge badge-current" data-i18n="upcoming_badge">Upcoming</span>
+            <h3 data-i18n="upcoming_title"></h3>
+            <p data-i18n="upcoming_desc"></p>
+          </div>
+        </div>
+
+        <!-- Current Notice Card -->
+        <div class="current-notice-card">
+          <div>
+            <span class="badge badge-current" data-i18n="current_badge">Current Notice</span>
+            <h3 data-i18n="current_title">Community Updates &amp; Upcoming Observances</h3>
+            <p data-i18n="current_desc">
+              For the latest announcements, Dhamma talks, and upcoming festival schedules (such as Vesak Day and Uposatha Days), please follow our official Facebook page.
+            </p>
+          </div>
+          <a
+            href="https://www.facebook.com/SamnakSambodhiDesaJaya/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+            data-i18n="current_cta"
+          >
+            Follow official updates ↗
+          </a>
+        </div>
+
+        <!-- Past Notices & Event Archive -->
+        <div class="archive-block">
+          <div class="archive-header">
+            <h3 data-i18n="archive_title">Past notices &amp; event archive</h3>
+            <p class="archive-hint" data-i18n="archive_hint">Click any event below to open its introduction page.</p>
+          </div>
+
+          <div id="event-archive-grid" class="archive-grid"></div>
+
+          <p class="archive-footnote" data-i18n="archive_footnote">
+            These are past notices from the earlier website, not active registrations or future dates.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Temple Etiquette -->
+    <section id="visit" class="section page-section" data-page="visit">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="visit_eyebrow">PLAN YOUR VISIT · 參訪須知</p>
+          <h2 data-i18n="visit_title">Temple Etiquette &amp; Visitor Information</h2>
+        </div>
+
+        <div class="visit-grid">
+          <div class="card">
+            <h3 data-i18n="etiquette_title">Simple Ways to Show Respect</h3>
+            <ul class="etiquette-list" id="etiquette-list"></ul>
+          </div>
+
+          <div class="card">
+            <h3 data-i18n="visit_info_title">Address &amp; Contact</h3>
+            <dl class="info-list">
+              <div>
+                <dt data-i18n="address_label">Location</dt>
+                <dd>19, Jalan 38, Taman Desa Jaya, Kepong, 52100 Selangor</dd>
+              </div>
+              <div>
+                <dt data-i18n="hours_label">Hours</dt>
+                <dd data-i18n="hours_value">Open daily, 7:00 am – 7:00 pm</dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:samnaksambodhidesajaya@gmail.com">samnaksambodhidesajaya@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Facebook</dt>
+                <dd>
+                  <a href="https://www.facebook.com/SamnakSambodhiDesaJaya/" target="_blank" rel="noopener noreferrer">
+                    facebook.com/SamnakSambodhiDesaJaya ↗
+                  </a>
+                </dd>
+              </div>
+            </dl>
+            <div class="visit-actions">
+              <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=Samnak+Sambodhi%2C+19+Jalan+38%2C+Taman+Desa+Jaya%2C+Kepong%2C+52100">Google Maps</a>
+              <a class="btn btn-secondary" target="_blank" rel="noopener noreferrer" href="https://waze.com/ul?q=Samnak+Sambodhi%2C+19+Jalan+38%2C+Taman+Desa+Jaya%2C+Kepong%2C+52100&navigate=yes">Waze</a>
+              <button type="button" class="btn btn-outline" id="copy-btn" data-i18n="copy">Copy address</button>
+              <span id="copy-status" role="status"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step-by-Step 13-Incense Offering Guide -->
+    <section id="guide" class="section page-section" data-page="guide">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="guide_eyebrow">TEMPLE GUIDE · 禮佛上香步驟</p>
+          <h2 data-i18n="guide_title">Step-by-Step Guide: Offering 13 Incense Sticks</h2>
+          <p class="section-desc" data-i18n="guide_desc">
+            Available in English, 中文, Bahasa Melayu, and မြန်မာဘာသာ.
+          </p>
+        </div>
+
+        <div class="guide-tabs" role="tablist" aria-label="Guide language">
+          <button type="button" role="tab" class="guide-tab active" data-guide-lang="en">English</button>
+          <button type="button" role="tab" class="guide-tab" data-guide-lang="zh">中文解说</button>
+          <button type="button" role="tab" class="guide-tab" data-guide-lang="ms">Bahasa Melayu</button>
+          <button type="button" role="tab" class="guide-tab" data-guide-lang="my">မြန်မာဘာသာ</button>
+        </div>
+
+        <div class="censer">
+          <div id="sticks" class="sticks" aria-hidden="true"></div>
+          <div class="pot" aria-hidden="true"></div>
+          <p id="stick-count" aria-live="polite"></p>
+        </div>
+
+        <div id="guide-steps" class="guide-steps"></div>
+      </div>
+    </section>
+
+    <section id="donate" class="section page-section" data-page="donate">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="donate_eyebrow">DĀNA · 隨喜布施</p>
+          <h2 data-i18n="donate_title">Support the Temple</h2>
+          <p class="section-desc" data-i18n="donate_desc"></p>
+        </div>
+        <div class="card donate-card">
+          <img src="./assets/images/duitnow-qr.jpg" alt="DuitNow QR: PERSATUAN BUDDIS SAM-QR" loading="lazy" />
+          <p data-i18n="donate_check"></p>
+          <a class="btn btn-primary" href="./assets/images/duitnow-qr.jpg" download="Samnak-Sambodhi-DuitNow-QR.jpg" data-i18n="donate_save">Save QR image</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page-by-Page Previous / Next Controls -->
+    <nav id="page-pager" class="container page-pager" aria-label="Page navigation">
+      <button type="button" id="prev-page-btn" class="btn btn-outline"></button>
+      <span id="page-indicator" class="page-indicator">1 / 7</span>
+      <button type="button" id="next-page-btn" class="btn btn-primary"></button>
+    </nav>
+  </main>
+
+  <!-- EVENT DETAIL PAGE VIEW (shown when clicking any event in Past notices & event archive) -->
+  <section id="event-detail-view" class="event-detail-view" hidden aria-live="polite">
+    <div class="container">
+      <div class="detail-topbar">
+        <button type="button" id="back-to-archive-btn" class="btn btn-secondary">
+          <span aria-hidden="true">←</span>
+          <span data-i18n="back_to_archive">Back to Past Notices &amp; Event Archive</span>
+        </button>
+      </div>
+
+      <article id="event-detail-card" class="event-detail-card"></article>
+
+      <nav class="detail-pager" aria-label="Adjacent archived events">
+        <button type="button" id="prev-event-btn" class="btn btn-outline"></button>
+        <button type="button" id="next-event-btn" class="btn btn-outline"></button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image preview">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">✕</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+      <div class="lightbox-nav">
+        <button type="button" id="lb-prev" class="btn btn-secondary" data-i18n="prev_photo">Previous photo</button>
+        <button type="button" id="lb-next" class="btn btn-secondary" data-i18n="next_photo">Next photo</button>
+      </div>
+    </figure>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Samnak Sambodhi Buddhist Temple · 三宝寺</strong>
+        <p>19, Jalan 38, Taman Desa Jaya, Kepong, 52100 Selangor</p>
+        <p>
+          <a href="mailto:samnaksambodhidesajaya@gmail.com">samnaksambodhidesajaya@gmail.com</a>
+          ·
+          <a href="https://www.facebook.com/SamnakSambodhiDesaJaya/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </p>
+      </div>
+      <div class="footer-credits">
+        <p data-i18n="footer_thanks">
+          With gratitude to Samnak Sambodhi Temple, Ms Lim Lee Took, Jackson Tan &amp; Peggy (Photos &amp; Info), Language Translators.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
