@@ -104,6 +104,7 @@
     const notYetPast = Date.now() < Date.parse("2027-02-01T00:00:00+08:00");
     document.querySelectorAll("[data-upcoming]").forEach((el) => { el.hidden = !notYetPast; });
     renderGallery();
+    renderStrip();
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       el.textContent = t(key);
@@ -181,6 +182,25 @@
       });
     });
   }
+
+  // Home page photo strip: drifts sideways as the page scrolls, until the visitor swipes it.
+  const strip = document.getElementById("filmstrip");
+  let stripTouched = false;
+  function renderStrip() {
+    const picks = Object.keys(DATA.galleryGroups).flatMap((g) =>
+      DATA.gallery.map((p, i) => ({ p, i })).filter((x) => x.p.group === g).slice(0, 2));
+    strip.innerHTML = picks.map(({ p, i }) =>
+      `<figure><img src="${p.thumb || p.src}" alt="" loading="lazy" /><figcaption>${escapeHtml(caption(i))}</figcaption></figure>`).join("");
+  }
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  ["pointerdown", "wheel", "keydown"].forEach((type) =>
+    strip.addEventListener(type, () => { stripTouched = true; }, { passive: true }));
+  window.addEventListener("scroll", () => {
+    if (stripTouched || calm.matches || !strip.offsetParent) return;
+    const box = strip.getBoundingClientRect();
+    const seen = Math.min(1, Math.max(0, (innerHeight - box.top) / (innerHeight + box.height)));
+    strip.scrollLeft = seen * (strip.scrollWidth - strip.clientWidth);
+  }, { passive: true });
 
   function renderArchiveCards() {
     archiveGrid.innerHTML = DATA.events

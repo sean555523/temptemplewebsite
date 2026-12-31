@@ -936,3 +936,29 @@ img.placeholder { object-fit: cover !important; background: #fbefc4; }
   .brand, .size-btn, .lang-switcher { flex: none; }
 }
 body.no-scroll { overflow: hidden; }
+
+/* Modern touches: photo-filled lettering, sideways photo strip, scroll effects */
+.showcase { padding: 3rem 0 4rem; overflow: hidden; }
+.mask-word { margin: 0; text-align: center; font: 700 clamp(5rem, 26vw, 18rem)/1.15 "Noto Sans SC", sans-serif;
+  color: #6b1f18; background: linear-gradient(rgba(107,31,24,.55), rgba(107,31,24,.55)), url("./assets/images/shrine-pavilion.jpg") center / cover;
+  -webkit-background-clip: text; background-clip: text; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) { .mask-word { color: transparent; } }
+.showcase-head { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; margin-block: 1.5rem; }
+.showcase-head h2 { margin: 0; }
+.filmstrip { display: flex; gap: 1rem; overflow-x: auto; padding: 0 1rem 1rem; }
+.filmstrip figure { flex: 0 0 min(70vw, 20rem); margin: 0; }
+.filmstrip img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 16px; display: block; }
+.filmstrip figcaption { margin-top: .5rem; font-size: .9rem; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .card, .highlight-card, .event-card, .step-card, .gallery-item, .showcase-head, .filmstrip {
+      animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+    .mask-word { animation: swell linear both; animation-timeline: view(); animation-range: entry 0% cover 55%; }
+    @media (min-width: 861px) {
+      .hero-figure { animation: drift linear both; animation-timeline: scroll(); animation-range: 0 700px; }
+    }
+  }
+}
+@keyframes rise { from { opacity: .15; translate: 0 2.5rem; } to { opacity: 1; translate: 0 0; } }
+@keyframes swell { from { scale: .7; } to { scale: 1; } }
+@keyframes drift { to { translate: 0 90px; } }
