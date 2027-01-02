@@ -1135,3 +1135,203 @@ window.TEMPLE_DATA.i18n.en.all_photos = "All photos";
 window.TEMPLE_DATA.i18n.zh.all_photos = "全部照片";
 window.TEMPLE_DATA.i18n.ms.all_photos = "Semua foto";
 window.TEMPLE_DATA.i18n.my.all_photos = "ဓာတ်ပုံအားလုံး";
+
+// First-visit questions and answers
+window.TEMPLE_DATA.faq = {
+  "en": {
+    "title": "First visit? Questions and answers",
+    "items": [
+      [
+        "Do I need to register before visiting?",
+        "No. Feel free to walk in during opening hours (7:00 am to 7:00 pm)."
+      ],
+      [
+        "What should I wear?",
+        "Please dress neatly and decently."
+      ],
+      [
+        "Where can I park?",
+        "You can park anywhere outside the temple."
+      ],
+      [
+        "How do I get there without a car?",
+        "You can walk, or book a Grab."
+      ],
+      [
+        "Do I need to bring offerings?",
+        "It is not necessary, but you are welcome to. Incense and candles are provided free of charge. Flowers are not provided."
+      ],
+      [
+        "When are the chanting and meditation sessions?",
+        "At 8:00 pm on the 1st and 15th of every lunar month."
+      ],
+      [
+        "Can I offer food to the monks?",
+        "Yes, at 10:00 am. No booking is needed."
+      ],
+      [
+        "Which language is spoken at the temple?",
+        "English."
+      ],
+      [
+        "Are children welcome? Is the temple accessible?",
+        "Children are welcome. The temple is mostly accessible, but the toilet is not."
+      ],
+      [
+        "May I take photos?",
+        "Yes."
+      ],
+      [
+        "Can I request a blessing?",
+        "Yes, you can."
+      ]
+    ]
+  },
+  "zh": {
+    "title": "初次到访？常见问题",
+    "items": [
+      [
+        "来访前需要登记吗？",
+        "不需要。开放时间内（早上7:00至晚上7:00）欢迎直接前来。"
+      ],
+      [
+        "应该穿什么？",
+        "请穿着得体。"
+      ],
+      [
+        "可以在哪里停车？",
+        "寺院外面都可以停车。"
+      ],
+      [
+        "没有车怎么去？",
+        "可以步行，或叫 Grab。"
+      ],
+      [
+        "需要带供品吗？",
+        "不是必须的，但欢迎携带。寺院免费提供香和蜡烛，不提供鲜花。"
+      ],
+      [
+        "诵经和禅修是什么时候？",
+        "每逢农历初一和十五，晚上8:00。"
+      ],
+      [
+        "可以供养法师斋食吗？",
+        "可以，时间是早上10:00，无需预约。"
+      ],
+      [
+        "寺院里使用什么语言？",
+        "英语。"
+      ],
+      [
+        "欢迎小孩吗？行动不便者方便吗？",
+        "欢迎小孩。寺院大部分地方方便通行，但厕所没有无障碍设施。"
+      ],
+      [
+        "可以拍照吗？",
+        "可以。"
+      ],
+      [
+        "可以请求祈福吗？",
+        "可以。"
+      ]
+    ]
+  },
+  "ms": {
+    "title": "Kali pertama datang? Soal jawab",
+    "items": [
+      [
+        "Perlukah saya mendaftar sebelum datang?",
+        "Tidak. Anda boleh terus datang pada waktu dibuka (7:00 pagi hingga 7:00 malam)."
+      ],
+      [
+        "Apakah pakaian yang sesuai?",
+        "Sila berpakaian kemas dan sopan."
+      ],
+      [
+        "Di mana saya boleh meletakkan kereta?",
+        "Di mana-mana di luar kuil."
+      ],
+      [
+        "Bagaimana ke sana tanpa kereta?",
+        "Anda boleh berjalan kaki atau menempah Grab."
+      ],
+      [
+        "Perlukah saya membawa persembahan?",
+        "Tidak wajib, tetapi dialu-alukan. Colok dan lilin disediakan secara percuma. Bunga tidak disediakan."
+      ],
+      [
+        "Bilakah sesi mengaji sutta dan meditasi?",
+        "Pukul 8:00 malam pada hari ke-1 dan ke-15 setiap bulan lunar."
+      ],
+      [
+        "Bolehkah saya mempersembahkan makanan kepada sami?",
+        "Boleh, pada pukul 10:00 pagi. Tempahan tidak diperlukan."
+      ],
+      [
+        "Bahasa apakah yang digunakan di kuil?",
+        "Bahasa Inggeris."
+      ],
+      [
+        "Adakah kanak-kanak dialu-alukan? Adakah kuil mudah diakses?",
+        "Kanak-kanak dialu-alukan. Kebanyakan kawasan mudah diakses, tetapi tandas tidak."
+      ],
+      [
+        "Bolehkah saya mengambil gambar?",
+        "Boleh."
+      ],
+      [
+        "Bolehkah saya memohon pemberkatan?",
+        "Boleh."
+      ]
+    ]
+  },
+  "my": {
+    "title": "ပထမဆုံး လာရောက်ပါသလား။ မေးလေ့ရှိသော မေးခွန်းများ",
+    "items": [
+      [
+        "မလာမီ စာရင်းသွင်းရန် လိုပါသလား။",
+        "မလိုပါ။ ဖွင့်ချိန်အတွင်း (နံနက် ၇ နာရီမှ ည ၇ နာရီ) တိုက်ရိုက် လာရောက်နိုင်ပါသည်။"
+      ],
+      [
+        "ဘာဝတ်ဆင်သင့်ပါသလဲ။",
+        "သပ်ရပ်ယဉ်ကျေးစွာ ဝတ်ဆင်ပါ။"
+      ],
+      [
+        "ကားကို ဘယ်မှာ ရပ်နိုင်ပါသလဲ။",
+        "ကျောင်းအပြင်ဘက် မည်သည့်နေရာတွင်မဆို ရပ်နိုင်ပါသည်။"
+      ],
+      [
+        "ကားမရှိလျှင် ဘယ်လိုသွားရမလဲ။",
+        "လမ်းလျှောက်၍ သို့မဟုတ် Grab ခေါ်၍ လာနိုင်ပါသည်။"
+      ],
+      [
+        "ပူဇော်ပစ္စည်း ယူလာရန် လိုပါသလား။",
+        "မလိုအပ်ပါ၊ သို့သော် ယူလာနိုင်ပါသည်။ အမွှေးတိုင်နှင့် ဖယောင်းတိုင်ကို အခမဲ့ ပေးပါသည်။ ပန်းကို မပေးပါ။"
+      ],
+      [
+        "ဘုရားဝတ်ရွတ်ခြင်းနှင့် တရားထိုင်ချိန်က ဘယ်အချိန်လဲ။",
+        "တရုတ်ပြက္ခဒိန် လစဉ် ၁ ရက်နှင့် ၁၅ ရက် ည ၈ နာရီ ဖြစ်ပါသည်။"
+      ],
+      [
+        "သံဃာတော်များကို ဆွမ်းကပ်နိုင်ပါသလား။",
+        "ကပ်နိုင်ပါသည်။ နံနက် ၁၀ နာရီ ဖြစ်ပြီး ကြိုတင်စာရင်းသွင်းရန် မလိုပါ။"
+      ],
+      [
+        "ကျောင်းတွင် ဘယ်ဘာသာစကား ပြောပါသလဲ။",
+        "အင်္ဂလိပ်ဘာသာ။"
+      ],
+      [
+        "ကလေးများ လာနိုင်ပါသလား။ သွားလာရ လွယ်ကူပါသလား။",
+        "ကလေးများကို ကြိုဆိုပါသည်။ နေရာအများစု သွားလာရ လွယ်ကူသော်လည်း အိမ်သာမှာ မလွယ်ကူပါ။"
+      ],
+      [
+        "ဓာတ်ပုံ ရိုက်နိုင်ပါသလား။",
+        "ရိုက်နိုင်ပါသည်။"
+      ],
+      [
+        "ဆုတောင်းမေတ္တာပို့ပေးရန် တောင်းဆိုနိုင်ပါသလား။",
+        "တောင်းဆိုနိုင်ပါသည်။"
+      ]
+    ]
+  }
+};

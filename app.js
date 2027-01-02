@@ -110,12 +110,21 @@
       el.textContent = t(key);
     });
     renderEtiquette();
+    renderFaq();
     renderArchiveCards();
     updatePagePager();
     if (!detailView.hidden) {
       const slug = getEventSlugFromHash();
       if (slug) renderEventDetail(slug);
     }
+  }
+
+  function renderFaq() {
+    const faq = DATA.faq[currentLang] || DATA.faq.en;
+    document.getElementById("faq-title").textContent = faq.title;
+    document.getElementById("faq-list").innerHTML = faq.items
+      .map(([q, a]) => `<details><summary>${escapeHtml(q)}</summary><p>${escapeHtml(a)}</p></details>`)
+      .join("");
   }
 
   function renderEtiquette() {

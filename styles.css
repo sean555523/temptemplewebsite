@@ -962,3 +962,8 @@ body.no-scroll { overflow: hidden; }
 @keyframes rise { from { opacity: .15; translate: 0 2.5rem; } to { opacity: 1; translate: 0 0; } }
 @keyframes swell { from { scale: .7; } to { scale: 1; } }
 @keyframes drift { to { translate: 0 90px; } }
+
+.faq { margin-top: 1.5rem; }
+.faq details { border-top: 1px solid var(--border); }
+.faq summary { cursor: pointer; padding: .85rem 0; font-weight: 600; }
+.faq details p { margin: 0 0 1rem; }
